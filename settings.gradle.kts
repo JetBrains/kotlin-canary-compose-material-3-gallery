@@ -7,7 +7,14 @@ include(":webApp")
 
 pluginManagement {
     repositories {
-        google()
+        google {
+            mavenContent {
+                includeGroupAndSubgroups("android")
+                includeGroupAndSubgroups("androidx")
+                includeGroupAndSubgroups("com.android")
+                includeGroupAndSubgroups("com.google")
+            }
+        }
         gradlePluginPortal()
         // Mirrors first to avoid HTTP 429 from repo.maven.apache.org on CI; mavenCentral() stays as fallback.
         // Dev builds (e.g. Kotlin 2.x-dev-N) are not on Central, so never ask it (a 429 on HEAD would fail resolution).
@@ -27,7 +34,14 @@ pluginManagement {
 
 dependencyResolutionManagement {
     repositories {
-        google()
+        google {
+            mavenContent {
+                includeGroupAndSubgroups("android")
+                includeGroupAndSubgroups("androidx")
+                includeGroupAndSubgroups("com.android")
+                includeGroupAndSubgroups("com.google")
+            }
+        }
         // Mirrors first to avoid HTTP 429 from repo.maven.apache.org on CI; mavenCentral() stays as fallback.
         // Dev builds (e.g. Kotlin 2.x-dev-N) are not on Central, so never ask it (a 429 on HEAD would fail resolution).
         maven("https://cache-redirector.jetbrains.com/repo.maven.apache.org/maven2") {
