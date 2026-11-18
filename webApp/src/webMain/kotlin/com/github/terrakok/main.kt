@@ -6,7 +6,7 @@ import androidx.compose.ui.window.ComposeViewport
 @OptIn(ExperimentalComposeUiApi::class)
 fun main() {
     println("Debug: Hello from Material 3 gallery")
-    ComposeViewport("composeApplication") {
+    ComposeViewport("composeApplication", configure = { setupWebA11y() }) {
         App()
     }
 }
