@@ -62,7 +62,11 @@ kotlin {
 
     android {
         namespace = "com.github.terrakok"
-        compileSdk = 37
+        compileSdk {
+            version = release(37) {
+                minorApiLevel = 2
+            }
+        }
         minSdk = 24
         androidResources { enable = true }
     }
