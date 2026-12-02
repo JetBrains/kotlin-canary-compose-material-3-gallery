@@ -1,6 +1,6 @@
 [versions]
 
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 compose-multiplatform = "1.13.0"
 agp = "9.4.0"
 androidx-activityCompose = "1.13.0"
